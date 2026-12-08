@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Sakib Sadman Arian — AI/ML Researcher &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of M. Sakib Sadman Arian — B.Sc. CSE candidate at AIUB, IEEE ICECE &amp; IEOM researcher, and full-stack AI/systems builder in Dhaka, Bangladesh." />
+  <meta property="og:title" content="M. Sakib Sadman Arian — Portfolio" />
+  <meta property="og:description" content="AI/ML Research, Explainable Forecasting, Multi-Agent Systems, and Full-Stack Engineering." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://msadmanarian.github.io/me/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">MSA</span>
+        <span class="brand-text">msadmanarian</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-pill" href="./resume.html">CV / Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">&#9789;</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">&#9776;</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Dhaka, Bangladesh &middot; B.Sc. CSE @ AIUB (Expected June 2027)</p>
+          <h1>M. Sakib Sadman Arian</h1>
+          <p class="hero-lead">
+            Computer Science &amp; Engineering undergraduate building <strong>explainable AI systems</strong>,
+            <strong>multi-agent workflows</strong>, and <strong>production full-stack software</strong> across Python, TypeScript, and C#/.NET.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="./resume.html">View Printable CV</a>
+            <a class="btn btn-ghost" href="https://github.com/msadmanarian" target="_blank" rel="noopener noreferrer">GitHub Profile &nearr;</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Key highlights">
+          <div class="hero-card-header">
+            <span class="status-dot"></span>
+            <span>Research &amp; Engineering Snapshot</span>
+          </div>
+          <dl class="metrics-grid">
+            <div class="metric">
+              <dt>IEEE 14th ICECE 2026</dt>
+              <dd>Paper #859 &middot; LightGBM + TreeSHAP (62.51% RMSE drop)</dd>
+            </div>
+            <div class="metric">
+              <dt>7th IEOM Bangladesh</dt>
+              <dd>1st &amp; Corresponding Author (Paper ID 195)</dd>
+            </div>
+            <div class="metric">
+              <dt>ICEI 2026 Presenter</dt>
+              <dd>Renewable Grid Integration (Abstract PP062-RGE047)</dd>
+            </div>
+            <div class="metric">
+              <dt>National 5th Place</dt>
+              <dd>Microsoft Office Specialist &middot; PowerPoint (Jul 2025)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Research & Publications -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Publications &amp; Research</p>
+            <h2>Peer-Reviewed Papers, Thesis &amp; Faculty Tracks</h2>
+          </div>
+          <p class="section-note">Focused on explainable energy forecasting, cellular sheaf digital twins, robotics path planning, and geospatial ML.</p>
+        </div>
+
+        <div class="research-grid" id="research-list"></div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Engineering &amp; Software</p>
+            <h2>Selected Builds &amp; Open-Source Work</h2>
+          </div>
+          <div class="project-controls">
+            <label class="sr-only" for="project-search">Filter projects by keyword</label>
+            <input id="project-search" class="search-input" type="search" placeholder="Search tech, domain, or title..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="ai-research">AI &amp; Research</button>
+          <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack &amp; Apps</button>
+          <button class="filter-btn" type="button" data-filter="systems">Systems &amp; Desktop</button>
+          <button class="filter-btn" type="button" data-filter="academic">Academic Capstones</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+        <p class="empty-state hidden" id="projects-empty">No projects matched that filter. Try clearing the search query.</p>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container two-col-layout">
+        <div>
+          <div class="section-head compact">
+            <div>
+              <p class="eyebrow">Leadership &amp; Roles</p>
+              <h2>Experience &amp; Competitions</h2>
+            </div>
+          </div>
+          <ol class="timeline" id="experience-list"></ol>
+        </div>
+
+        <div>
+          <div class="section-head compact">
+            <div>
+              <p class="eyebrow">Academic Background</p>
+              <h2>Education &amp; Honors</h2>
+            </div>
+          </div>
+          <div class="edu-stack" id="education-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Technical Stack</p>
+            <h2>Languages, Frameworks &amp; Domains</h2>
+          </div>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Get in Touch</p>
+            <h2>Open to Software Engineering, AI/ML &amp; Research Roles</h2>
+            <p class="contact-copy">
+              Available for internships, research collaborations, and full-stack or AI engineering projects from Dhaka, Bangladesh or remote.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <div class="copy-row">
+              <code>msadmanarian@gmail.com</code>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="msadmanarian@gmail.com">Copy Email</button>
+            </div>
+            <div class="copy-row">
+              <code>23-54986-3@student.aiub.edu</code>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="23-54986-3@student.aiub.edu">Copy Academic</button>
+            </div>
+            <div class="contact-links">
+              <a class="btn btn-primary" href="mailto:msadmanarian@gmail.com">Send Email</a>
+              <a class="btn btn-ghost" href="https://github.com/msadmanarian" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+              <a class="btn btn-ghost" href="./resume.html">Printable CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> M. Sakib Sadman Arian &middot; Built for <code>github.com/msadmanarian/me</code></p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-surface">
+      <div class="modal-top">
+        <span class="badge" id="modal-category"></span>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <h3 id="modal-title"></h3>
+      <p class="modal-subtitle" id="modal-subtitle"></p>
+      <p class="modal-desc" id="modal-desc"></p>
+      <ul class="modal-highlights" id="modal-highlights"></ul>
+      <div class="tag-row" id="modal-tags"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
